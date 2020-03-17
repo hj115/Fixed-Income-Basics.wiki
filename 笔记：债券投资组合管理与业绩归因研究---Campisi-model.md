@@ -19,10 +19,33 @@
 第五，开展业绩归因，分析收益来源。客观分析法和主观分析法。 e.g.bond portfolio -> coupon rate + capital gains
 
 # 债券组合业绩归因分析模型原理
-1. Models: W-T duration, Breukelen , Campisi
+1. Models: 
+* Brinson 分解模型：资产配置贡献；择股能力贡献；交互贡献
+* W-T duration, Breukelen , Campisi
 2. Campisi:
    income return
    price return: treasury effect; spread effect; selection effect
+总收益＝利息收入＋价格变动收益
+     ＝利息收入＋基准曲线变动收益＋个券选择效应
+     ＝利息收入＋国债效应＋信用利差效应＋个券选择效应
+     ＝a_i
+～ benchmark 
+inputs:
+bond portfolio market value weight
+total return
+duration at t0
+yield curve at t0 & t1
+nominal weight
+industry --> treasury yield changes (matching average duration) 
+industry --> spread changes
+
+3.
+* yield curve:
+1. shift effect
+2. twist effect
+* excess
+1. allocation effect
+2. selection effect
 
 
 
